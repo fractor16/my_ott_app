@@ -1,0 +1,324 @@
+{
+  "carousels": [
+    {
+      "id": "c1",
+      "title": "Trending Now",
+      "videos": [
+        {
+          "id": "v1",
+          "title": "Big Buck Bunny (short)",
+          "description": "Sample video - Big Buck Bunny short clip",
+          "duration": 60,
+          "thumbnail": "https://picsum.photos/seed/bunny/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "v2",
+          "title": "Elephant Dream",
+          "description": "Sample clip 2",
+          "duration": 45,
+          "thumbnail": "https://picsum.photos/seed/clip2/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+          "id": "v3",
+          "title": "For Bigger Blazes",
+          "description": "A nature sample clip",
+          "duration": 30,
+          "thumbnail": "https://picsum.photos/seed/nature/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "id": "v9",
+          "title": "Subway Surfers",
+          "description": "Action-packed adventure",
+          "duration": 55,
+          "thumbnail": "https://picsum.photos/seed/subway/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "id": "v10",
+          "title": "Mountain Escape",
+          "description": "Thrilling mountain journey",
+          "duration": 70,
+          "thumbnail": "https://picsum.photos/seed/mountain/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Because you watched: Sci-Fi",
+      "videos": [
+        {
+          "id": "v4",
+          "title": "For Bigger Escapes",
+          "description": "A sci-fi sample trailer",
+          "duration": 75,
+          "thumbnail": "https://picsum.photos/seed/scifi/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        },
+        {
+          "id": "v5",
+          "title": "For Bigger Fun",
+          "description": "Short space loop",
+          "duration": 20,
+          "thumbnail": "https://picsum.photos/seed/space/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        },
+        {
+          "id": "v11",
+          "title": "Galaxy Quest",
+          "description": "Interstellar adventure begins",
+          "duration": 88,
+          "thumbnail": "https://picsum.photos/seed/galaxy/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        },
+        {
+          "id": "v12",
+          "title": "Time Paradox",
+          "description": "Mind-bending time travel",
+          "duration": 95,
+          "thumbnail": "https://picsum.photos/seed/time/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Shorts & Reels",
+      "videos": [
+        {
+          "id": "v6",
+          "title": "For Bigger Joyrides",
+          "description": "Quick reel",
+          "duration": 12,
+          "thumbnail": "https://picsum.photos/seed/reel1/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        },
+        {
+          "id": "v7",
+          "title": "For Bigger Meltdowns",
+          "description": "Another quick reel",
+          "duration": 15,
+          "thumbnail": "https://picsum.photos/seed/reel2/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+        },
+        {
+          "id": "v8",
+          "title": "Sintel",
+          "description": "Short reel",
+          "duration": 18,
+          "thumbnail": "https://picsum.photos/seed/reel3/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+        },
+        {
+          "id": "v13",
+          "title": "Dance Fever",
+          "description": "Viral dance challenge",
+          "duration": 25,
+          "thumbnail": "https://picsum.photos/seed/dance/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        },
+        {
+          "id": "v14",
+          "title": "Cooking Hacks",
+          "description": "Quick kitchen tips",
+          "duration": 22,
+          "thumbnail": "https://picsum.photos/seed/cooking/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "Comedy Specials",
+      "videos": [
+        {
+          "id": "v15",
+          "title": "Laugh Riot",
+          "description": "Stand-up comedy special",
+          "duration": 120,
+          "thumbnail": "https://picsum.photos/seed/comedy1/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "v16",
+          "title": "Funny Bones",
+          "description": "Comedy sketch collection",
+          "duration": 45,
+          "thumbnail": "https://picsum.photos/seed/comedy2/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+          "id": "v17",
+          "title": "Prank Wars",
+          "description": "Hilarious prank compilation",
+          "duration": 38,
+          "thumbnail": "https://picsum.photos/seed/comedy3/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "id": "v18",
+          "title": "Satire Central",
+          "description": "Political comedy show",
+          "duration": 52,
+          "thumbnail": "https://picsum.photos/seed/comedy4/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "Documentaries",
+      "videos": [
+        {
+          "id": "v19",
+          "title": "Ocean Depths",
+          "description": "Exploring marine life",
+          "duration": 180,
+          "thumbnail": "https://picsum.photos/seed/ocean/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "v20",
+          "title": "Ancient Civilizations",
+          "description": "History of lost empires",
+          "duration": 156,
+          "thumbnail": "https://picsum.photos/seed/ancient/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+          "id": "v21",
+          "title": "Space Exploration",
+          "description": "Journey to the stars",
+          "duration": 142,
+          "thumbnail": "https://picsum.photos/seed/exploration/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "id": "v22",
+          "title": "Wildlife Chronicles",
+          "description": "Animal behavior study",
+          "duration": 135,
+          "thumbnail": "https://picsum.photos/seed/wildlife/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": "Action & Adventure",
+      "videos": [
+        {
+          "id": "v23",
+          "title": "Extreme Sports",
+          "description": "Adrenaline pumping action",
+          "duration": 68,
+          "thumbnail": "https://picsum.photos/seed/extreme/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "v24",
+          "title": "Mountain Climbing",
+          "description": "Conquer the peaks",
+          "duration": 72,
+          "thumbnail": "https://picsum.photos/seed/climbing/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+          "id": "v25",
+          "title": "Desert Rally",
+          "description": "High-speed desert racing",
+          "duration": 61,
+          "thumbnail": "https://picsum.photos/seed/rally/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "id": "v26",
+          "title": "Urban Exploration",
+          "description": "Discover hidden cities",
+          "duration": 59,
+          "thumbnail": "https://picsum.photos/seed/urban/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": "Music Videos",
+      "videos": [
+        {
+          "id": "v27",
+          "title": "Chart Toppers",
+          "description": "Latest hit music videos",
+          "duration": 24,
+          "thumbnail": "https://picsum.photos/seed/music1/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "v28",
+          "title": "Live Concerts",
+          "description": "Epic live performances",
+          "duration": 48,
+          "thumbnail": "https://picsum.photos/seed/music2/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+          "id": "v29",
+          "title": "Acoustic Sessions",
+          "description": "Intimate music moments",
+          "duration": 32,
+          "thumbnail": "https://picsum.photos/seed/music3/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "id": "v30",
+          "title": "Music Festivals",
+          "description": "Festival highlights",
+          "duration": 55,
+          "thumbnail": "https://picsum.photos/seed/music4/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": "Educational Content",
+      "videos": [
+        {
+          "id": "v31",
+          "title": "Science Explained",
+          "description": "Complex concepts made simple",
+          "duration": 28,
+          "thumbnail": "https://picsum.photos/seed/science/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "v32",
+          "title": "Language Lessons",
+          "description": "Learn new languages",
+          "duration": 35,
+          "thumbnail": "https://picsum.photos/seed/language/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+          "id": "v33",
+          "title": "Tech Tutorials",
+          "description": "Master new technologies",
+          "duration": 42,
+          "thumbnail": "https://picsum.photos/seed/tech/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "id": "v34",
+          "title": "Art Masterclass",
+          "description": "Learn from the masters",
+          "duration": 50,
+          "thumbnail": "https://picsum.photos/seed/art/400/700",
+          "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        }
+      ]
+    }
+  ]
+}

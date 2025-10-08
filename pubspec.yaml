@@ -1,0 +1,32 @@
+name: my_ott_app
+description: Flutter OTT prototype (Netflix-style + Reels) — Clean Architecture + BLoC
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.19.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.5
+  flutter_bloc: ^8.1.2
+  equatable: ^2.0.5
+  json_annotation: ^4.8.0
+  video_player: ^2.10.0
+  chewie: ^1.11.3
+  package_info_plus: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.6
+  json_serializable: ^6.6.2
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/mock_data.json
